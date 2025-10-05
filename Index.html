@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JMD Store | Dashboard</title>
+  <style>
+    body {
+      font-family: "Poppins", Arial, sans-serif;
+      background: linear-gradient(180deg, #f4f7fb, #e6ebf3);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+    h1 {
+      margin-bottom: 5px;
+      color: #222;
+    }
+    h2 {
+      color: #555;
+      font-weight: 400;
+      margin-bottom: 40px;
+    }
+    .button-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 140px);
+      gap: 20px;
+    }
+    .btn {
+      padding: 20px;
+      font-size: 17px;
+      color: white;
+      border: none;
+      border-radius: 14px;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: all 0.25s ease;
+    }
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    }
+    .billing { background: #007bff; }
+    .stock { background: #ff9800; }
+    .reports { background: #4caf50; }
+    .issues { background: #f44336; }
+    footer {
+      position: absolute;
+      bottom: 10px;
+      font-size: 13px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <h1>🏪 JMD Store</h1>
+  <h2>Shop Management System</h2>
+
+  <div class="button-grid">
+    <button class="btn billing" onclick="openPage('billing.html')">🧾 Billing</button>
+    <button class="btn stock" onclick="openPage('stock.html')">📦 Stock</button>
+    <button class="btn reports" onclick="openPage('reports.html')">📊 Reports</button>
+    <button class="btn issues" onclick="openPage('issues.html')">⚠️ Issues</button>
+  </div>
+
+  <footer>© 2025 JMD Store</footer>
+
+  <script>
+    function openPage(page) {
+      window.location.href = page;
+    }
+  </script>
+</body>
+</html>
